@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.1.0",
+  "status": "proposed",
+  "namespaces": [
+    {
+      "namespace": "nosai.agv",
+      "owner": "NOSAI-Federation/agent-governance-vocabulary",
+      "authority": "upstream"
+    },
+    {
+      "namespace": "aacp",
+      "owner": "darklordVirtual/agent-authority-conformance",
+      "authority": "upstream"
+    },
+    {
+      "namespace": "adc",
+      "owner": "agentic-datacenter/agentic-datacenter",
+      "authority": "upstream"
+    },
+    {
+      "namespace": "remora",
+      "owner": "darklordVirtual/REMORA-research",
+      "authority": "upstream"
+    },
+    {
+      "namespace": "abs",
+      "owner": "darklordVirtual/agentic-bank-system",
+      "authority": "upstream"
+    },
+    {
+      "namespace": "nosai.community",
+      "owner": "NOSAI-Federation/community",
+      "authority": "upstream"
+    },
+    {
+      "namespace": "mgav",
+      "authority": "approved export only"
+    },
+    {
+      "namespace": "aae",
+      "authority": "projection only"
+    }
+  ],
+  "adapters": [
+    {
+      "id": "nosai.agv.crosswalk",
+      "input": "pinned vocabulary and crosswalk YAML",
+      "output": [
+        "vocabulary_term",
+        "crosswalk_mapping"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "aacp.federation",
+      "input": "versioned federation records",
+      "output": [
+        "federation_edge",
+        "claim",
+        "run"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "aacp.assessment",
+      "input": "versioned conformance assessment",
+      "output": [
+        "profile",
+        "evidence",
+        "claim"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "adc.evidence",
+      "input": "result card and evidence bundle",
+      "output": [
+        "scenario",
+        "run",
+        "event",
+        "metric"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "remora.declaration",
+      "input": "public capability and boundary declarations",
+      "output": [
+        "capability",
+        "trust_boundary",
+        "claim"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "mgav.aggregate",
+      "input": "explicitly approved aggregate export",
+      "output": [
+        "metric",
+        "claim"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "abs.simulation",
+      "input": "future domain bundle",
+      "output": [
+        "scenario",
+        "run",
+        "event"
+      ],
+      "status": "design-only"
+    }
+  ]
+}
