@@ -1,0 +1,22 @@
+name: AAE smoke and render
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install .
+      - run: python -m unittest discover -s tests -v
+      - run: aae examples/synthetic-trace.jsonl --adapter adc --source synthetic-fixture --revision demo --classification public --synthetic --out build/demo
+      - run: cat build/demo/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-assurance-demo
+          path: build/demo/

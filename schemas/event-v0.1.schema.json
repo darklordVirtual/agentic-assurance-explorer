@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AAE event bootstrap v0.1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_id",
+    "run_id",
+    "stream_id",
+    "ordinal",
+    "family",
+    "clock",
+    "source_id",
+    "observer",
+    "native_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "event_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "stream_id": {
+      "type": "string"
+    },
+    "ordinal": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "family": {
+      "type": "string"
+    },
+    "clock": {
+      "type": "object",
+      "required": [
+        "domain_id",
+        "kind",
+        "native_value",
+        "unit"
+      ],
+      "properties": {
+        "domain_id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "simulation",
+            "utc_wall",
+            "monotonic",
+            "logical",
+            "unknown"
+          ]
+        },
+        "native_value": {
+          "type": [
+            "integer",
+            "number",
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "precision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "recorded_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "observer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "native_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "causal_parents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "attributes": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

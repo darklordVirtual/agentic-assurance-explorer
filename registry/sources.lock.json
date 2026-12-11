@@ -1,0 +1,71 @@
+{
+  "status": "research snapshots, not compatibility certification",
+  "sources": [
+    {
+      "namespace": "nosai.agv",
+      "repository": "NOSAI-Federation/agent-governance-vocabulary",
+      "revision": "3a9ad68bd3ea39aab267bc5e7534c7e914a0ba31",
+      "paths": [
+        "vocabulary.yaml",
+        "crosswalk/",
+        "docs/rationale/crosswalk-evidence-states.md",
+        "README.md"
+      ]
+    },
+    {
+      "namespace": "aacp",
+      "repository": "darklordVirtual/agent-authority-conformance",
+      "revision": "434e547b3d666bd485faa4323fdfa8963070e7b4",
+      "paths": [
+        "TERMINOLOGY.md",
+        "RUN-PROTOCOL-v0.3.md",
+        "schema/federation-edge-record-v1.schema.json",
+        "schema/federation-run-v1.schema.json",
+        "schema/federation-adapter-v1.schema.json",
+        "schema/assessment-v0.2.schema.json"
+      ]
+    },
+    {
+      "namespace": "adc",
+      "repository": "agentic-datacenter/agentic-datacenter",
+      "revision": "3b6636f069fd77e6d3ed03cc1ba6bafde79db476",
+      "paths": [
+        "docs/bench/HOW-IT-WORKS.md",
+        "docs/design/adr/0038-authority-in-time-and-the-action-trace.md",
+        "docs/reference/telemetry-v1.schema.json",
+        "docs/reference/gate-http-v1.schema.json",
+        "packages/agentic-datacenter-core/src/agentic_datacenter/core/clock.py"
+      ]
+    },
+    {
+      "namespace": "remora",
+      "repository": "darklordVirtual/REMORA-research",
+      "revision": "8b4fd712e66341eae5c0aa1a4fc23c36159266ac",
+      "paths": [
+        "ARCHITECTURE.md",
+        "docs/assurance/capability_register_v1.yaml",
+        "docs/assurance/evidence_levels.md",
+        "docs/interop/remora-boundaries-v1.schema.json",
+        "docs/interop/remora-capabilities-v1.schema.json"
+      ]
+    },
+    {
+      "namespace": "abs",
+      "repository": "darklordVirtual/agentic-bank-system",
+      "revision": "8d43bd7016d6adb2c762062d8d40904dcb3f58d7",
+      "paths": [
+        "README.md",
+        "docs/design/SDD-ABS-001.md"
+      ],
+      "status": "design-only"
+    },
+    {
+      "namespace": "nosai.community",
+      "repository": "NOSAI-Federation/community",
+      "revision": "677f51c612a692ba727688d21d7209019a20f6e4",
+      "paths": [
+        "README.md"
+      ]
+    }
+  ]
+}
